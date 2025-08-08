@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexhire Consultants - Leading HR solutions provider offering Training & Development, Placement Services, and Manpower Recruitment since 2013">
+    <meta name="keywords" content="HR consultancy, placement services, manpower recruitment, training development, HR solutions">
+    <meta name="author" content="Nexhire Consultants">
+    <title>Nexhire Consultants - Professional HR Solutions</title>
+    <link rel="icon" type="image/png" href="logo-geometric-bg.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <div class="logo-container">
+                        <img src="logo-geometric.png" alt="Nexhire Geometric Logo" class="logo-image">
+                        <img src="logo-text.png" alt="Nexhire Text Logo" class="logo-text-image">
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#our-process" class="nav-link">Our Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#jobs" class="nav-link">Current Jobs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Image Slider Section with Contact Form -->
+    <section id="home" class="image-slider">
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Professional Team Meeting" loading="lazy">
+                    <div class="slide-content">
+                        <h1>Hire Smarter, Not Harder</h1>
+                        <p>We Filter the Noise So You Don't Have To</p>
+                        <p>Based in Gurugram, we help growing companies skip the resume chaos and connect only with top-tier, pre-vetted candidates - saving your team time, energy, and hiring headaches.</p>
+                        <div class="mobile-contact-btn">
+                            <button class="btn btn-primary" onclick="toggleContactForm()">Contact Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="Team Collaboration" loading="lazy">
+                    <div class="slide-content">
+                        <h1>Build Teams That Last</h1>
+                        <p>We don't just fill vacancies - we help you build teams that last. Connect with pre-vetted candidates who stick, thrive, and grow with your company.</p>
+                        <div class="mobile-contact-btn">
+                            <button class="btn btn-primary" onclick="toggleContactForm()">Contact Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Career Growth" loading="lazy">
+                    <div class="slide-content">
+                        <h1>Stress-Free Hiring Process</h1>
+                        <p>Skip the resume mess. Let Nex Hire handle the hunt and deliver only the talent that fits your company culture and requirements.</p>
+                        <div class="mobile-contact-btn">
+                            <button class="btn btn-primary" onclick="toggleContactForm()">Contact Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+        
+        <!-- Contact Form Overlay -->
+        <div class="slider-contact-form">
+            <div class="contact-form-card">
+                <h3>Quick Contact</h3>
+                <p>Get in touch with us for immediate assistance</p>
+                <form class="slider-contact-form-content">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="rpo">Recruitment Process Outsourcing (RPO)</option>
+                        <option value="interview-prep">Interview Prep Program</option>
+                        <option value="resume-builder">Resume Builder</option>
+                        <option value="talent-acquisition">Talent Acquisition</option>
+                        <option value="hr-consulting">HR Consulting</option>
+                    </select>
+                    <textarea placeholder="Your Message (Optional)" rows="3"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Carousel Section -->
+    <section class="logo-carousel">
+        <div class="container">
+            <div class="carousel-header">
+                <h3>Trusted by Leading Companies</h3>
+            </div>
+            <div class="carousel-container">
+                                 <div class="carousel-track">
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-tv"></i>
+                             <span>NBC</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-star"></i>
+                             <span>Glamour</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-cube"></i>
+                             <span>Axiom</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-laptop-code"></i>
+                             <span>TechCorp</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-lightbulb"></i>
+                             <span>InnovateLab</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-globe"></i>
+                             <span>GlobalHR</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-rocket"></i>
+                             <span>FutureWorks</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-crown"></i>
+                             <span>EliteSolutions</span>
+                         </div>
+                     </div>
+                     <!-- Duplicate items for seamless loop -->
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-tv"></i>
+                             <span>NBC</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-star"></i>
+                             <span>Glamour</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-cube"></i>
+                             <span>Axiom</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-laptop-code"></i>
+                             <span>TechCorp</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-lightbulb"></i>
+                             <span>InnovateLab</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-globe"></i>
+                             <span>GlobalHR</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-rocket"></i>
+                             <span>FutureWorks</span>
+                         </div>
+                     </div>
+                     <div class="carousel-item">
+                         <div class="logo-item">
+                             <i class="fas fa-crown"></i>
+                             <span>EliteSolutions</span>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Nex Hire</h2>
+                <p>We don't just fill vacancies - we help you build teams that last</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Founded in 2021 by Nishant Kumar, Nex Hire was born out of a simple frustration: great companies struggling to find great people, and wasting hours sifting through irrelevant resumes. Since then, we've helped 117+ agencies and companies hire candidates who don't just join - they stick, thrive, and grow with the company.</p>
+                    <p>We're a Gurugram-based recruitment agency that removes the noise from hiring. No more endless screening. No more "close enough" candidates. Just curated, committed professionals who are a perfect fit skill-wise and culture-wise.</p>
+                    <p>Whether you're scaling your startup or strengthening your core team, we make hiring stress-free, smart, and strategic.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>117+</h3>
+                            <p>Agencies & Companies</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2021</h3>
+                            <p>Founded</p>
+                        </div>
+                        <div class="stat">
+                            <h3>Gurugram</h3>
+                            <p>Based</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Nexhire Consultants team meeting in professional office environment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="our-process">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our 3-Step Hiring Process</h2>
+                <p>Streamlined recruitment that saves you time and delivers results</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step step-1">
+                    <div class="step-circle">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Step 1: Share Your Hiring Needs</h3>
+                        <div class="step-points">
+                            <p>• Tell us what role you're hiring for</p>
+                            <p>• Share the skills and qualities you want in a candidate</p>
+                            <p>• We take time to understand your company and team</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step step-2">
+                    <div class="step-content">
+                        <h3>Step 2: We Filter, You Relax</h3>
+                        <div class="step-points">
+                            <p>• We screen out unqualified or irrelevant resumes</p>
+                            <p>• Only the best-matched candidates are shortlisted</p>
+                            <p>• You skip the noise and save hours of sorting</p>
+                        </div>
+                    </div>
+                    <div class="step-circle">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                </div>
+                
+                <div class="process-step step-3">
+                    <div class="step-circle">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3>Step 3: Hire the Perfect Fit</h3>
+                        <div class="step-points">
+                            <p>• We send you top candidates, ready for interviews</p>
+                            <p>• You choose who fits best</p>
+                            <p>• Fast, smooth, and stress-free hiring</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Enquiry Section -->
+    <!--
+    <section class="quick-enquiry">   
+        <div class="container">
+            <div class="section-header">
+                <h2>Quick Enquiry</h2>
+                <p>Get in touch with us for immediate assistance</p>
+            </div>
+            <div class="enquiry-content">
+                <div class="enquiry-info">
+                    <h3>Why Choose Us?</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 10+ Years of Experience</li>
+                        <li><i class="fas fa-check"></i> 500+ Successful Placements</li>
+                        <li><i class="fas fa-check"></i> Professional HR Solutions</li>
+                        <li><i class="fas fa-check"></i> Affordable Services</li>
+                        <li><i class="fas fa-check"></i> Expert Team Support</li>
+                        <li><i class="fas fa-check"></i> Quick Response Time</li>
+                    </ul>
+                    <div class="enquiry-contact">
+                        <div class="contact-highlight">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us Now</h4>
+                                <p>98XXXXXXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-highlight">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>info@nexhireconsultants.co.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="enquiry-form-container">
+                    <div class="enquiry-form-card">
+                        <h3>Send us a Quick Enquiry</h3>
+                        <form class="quick-enquiry-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="placement">Placement Services</option>
+                                <option value="recruitment">Manpower Recruitment</option>
+                                <option value="training">Training & Development</option>
+                                <option value="hr">HR Consultant</option>
+                            </select>
+                            <textarea placeholder="Your Message (Optional)" rows="3"></textarea>
+                            <button type="submit" class="btn btn-primary">Send Enquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Specialized recruitment solutions that deliver results</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3>Recruitment Process Outsourcing (RPO)</h3>
+                    <p>Let us handle the hiring hustle. Tired of drowning in irrelevant resumes? We take over your entire recruitment process right from filtering out junk applications to delivering the top 1% candidates who don't just join your team, but grow with you.</p>
+                    <a href="#" class="service-link">View More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Interview Prep Program</h3>
+                    <p>Because good candidates deserve great preparation. We help potential hires show up prepared, polished, and confident. From common questions to real-time scenarios, we make sure they don't just survive the interview - they own it.</p>
+                    <a href="#" class="service-link">View More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Resume Builder</h3>
+                    <p>Resumes that stand out, not blend in. We craft clean, job-ready, and ATS-friendly resumes that speak the language recruiters love. Whether it's fresh talent or experienced professionals, we make sure their profile reflects their potential clearly and confidently.</p>
+                    <a href="#" class="service-link">View More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="services-closing">
+                <p>At Nex Hire, we don't just connect people with companies—we connect the right people with the right companies. That's why over 117 agencies and companies trust us to build their dream teams.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries">
+        <div class="container">
+            <div class="section-header">
+                <h2>Industries We Serve</h2>
+                <p>Our vision is to become a reputed placement agency providing services to diverse industries</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <i class="fas fa-industry"></i>
+                    <h3>Manufacturing & Operations</h3>
+                </div>
+                <div class="industry-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>FMCG</h3>
+                </div>
+                <div class="industry-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>IT & ITES</h3>
+                </div>
+                <div class="industry-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Automobile</h3>
+                </div>
+                <div class="industry-card">
+                    <i class="fas fa-hard-hat"></i>
+                    <h3>Construction</h3>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Jobs Section -->
+    <section id="jobs" class="jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Current Job Openings</h2>
+                <p>Note: *for jobs use dummy data</p>
+            </div>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Finance Manager</h3>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <div class="job-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Faridabad</p>
+                        <p><i class="fas fa-clock"></i> 5-8 Years</p>
+                        <p><i class="fas fa-money-bill-wave"></i> Competitive Salary</p>
+                    </div>
+                    <p class="job-description">We are looking for a Finance Manager with expertise in financial planning, analysis, and financial modelling to join our dynamic finance team.</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Digital Marketing Executive</h3>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <div class="job-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Noida</p>
+                        <p><i class="fas fa-clock"></i> 3-8 Years</p>
+                        <p><i class="fas fa-money-bill-wave"></i> Competitive Salary</p>
+                    </div>
+                    <p class="job-description">Creating content, including text posts, video and images for use on social media. Interacting with customers and dealing with customer enquiries.</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Office Assistant</h3>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <div class="job-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Faridabad</p>
+                        <p><i class="fas fa-clock"></i> 0-1 Years</p>
+                        <p><i class="fas fa-money-bill-wave"></i> Competitive Salary</p>
+                    </div>
+                    <p class="job-description">Urgently require for an office assistant. Female fresher can apply. Good communication skills and basic computer knowledge required.</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>Engineer Plastic Moulding</h3>
+                        <span class="job-type">Full Time</span>
+                    </div>
+                    <div class="job-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Faridabad</p>
+                        <p><i class="fas fa-clock"></i> 4-6 Years</p>
+                        <p><i class="fas fa-money-bill-wave"></i> Competitive Salary</p>
+                    </div>
+                    <p class="job-description">Design plastic injection molds and die-casting molds. Develop electrode designs for EDM machining. Apply GD&T principles effectively.</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+            </div>
+            <div class="jobs-cta">
+                <a href="#" class="btn btn-secondary">View All Jobs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Clients Say</h2>
+                <p>Testimonials from satisfied clients</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Recently, due to high staff turnover, we had a lot of vacancies and need to fill these positions quickly. We contacted Nexhire Consultants and they delivered exceptional results."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Dharani</h4>
+                        <p>HR Manager</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"You have done a great job. Thanks so much for such an amazing experience working with you! You were undoubtedly one of the best consultants we've worked with."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Mamta Khandelwal</h4>
+                        <p>Director</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Good experience with this organization. Every time, they were incredibly helpful in finding the right person for our company. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Rai</h4>
+                        <p>CEO</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Find Your Next Star Hire - Without the Hassle</h2>
+                <p>Skip the resume mess. Let Nex Hire handle the hunt and deliver only the talent that fits.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Talk to Hiring Experts, Not Just a Form</h3>
+                            <p>We're real people with real experience - ready to understand your needs and act fast.</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Zero Junk, Only Job-Ready Talent</h3>
+                            <p>We filter the noise. No more sifting through unqualified applications - we send you the top picks.</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Save Time, Hire Smarter</h3>
+                            <p>We cut your hiring time in half by doing the heavy lifting for you.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                                                    <select id="service" name="service" required>
+                            <option value="">Select Service</option>
+                            <option value="rpo">Recruitment Process Outsourcing (RPO)</option>
+                            <option value="interview-prep">Interview Prep Program</option>
+                            <option value="resume-builder">Resume Builder</option>
+                            <option value="talent-acquisition">Talent Acquisition</option>
+                            <option value="hr-consulting">HR Consulting</option>
+                        </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NEX HIRE</h3>
+                    <p>Your trusted partner in recruitment solutions since 2021. We help growing companies skip the resume chaos and connect only with top-tier, pre-vetted candidates.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                                         <ul>
+                         <li><a href="#home">Home</a></li>
+                         <li><a href="#about">About Us</a></li>
+                         <li><a href="#our-process">Our Process</a></li>
+                         <li><a href="#services">Our Services</a></li>
+                         <li><a href="#jobs">Current Jobs</a></li>
+                         <li><a href="#contact">Contact Us</a></li>
+                     </ul>
+                </div>
+                                 <div class="footer-section">
+                     <h4>Our Services</h4>
+                                           <ul>
+                          <li><a href="#services">Recruitment Process Outsourcing (RPO)</a></li>
+                          <li><a href="#services">Interview Prep Program</a></li>
+                          <li><a href="#services">Resume Builder</a></li>
+                          <li><a href="#services">Talent Acquisition</a></li>
+                          <li><a href="#services">HR Consulting</a></li>
+                      </ul>
+                 </div>
+                                 <div class="footer-section">
+                     <h4>Contact Info</h4>
+                     <p><i class="fas fa-map-marker-alt"></i> Gurugram, Haryana, India</p>
+                     <p><i class="fas fa-phone"></i> 7015435064</p>
+                     <p><i class="fas fa-envelope"></i> info@nexhire.com</p>
+                 </div>
+            </div>
+                         <div class="footer-bottom">
+                 <p>&copy; 2025 Nex Hire. All Rights Reserved.</p>
+             </div>
+        </div>
+    </footer>
+
+    <!-- Contact Form Popup Overlay -->
+    <div class="contact-form-overlay" id="contactFormOverlay">
+        <div class="contact-form-popup">
+            <button class="popup-close" id="popupCloseBtn" aria-label="Close contact form">×</button>
+            <h3>Quick Contact</h3>
+            <p>Get in touch with us for immediate assistance</p>
+            <form class="slider-contact-form-content">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone Number" required>
+                <select required>
+                    <option value="">Select Service</option>
+                    <option value="rpo">Recruitment Process Outsourcing (RPO)</option>
+                    <option value="interview-prep">Interview Prep Program</option>
+                    <option value="resume-builder">Resume Builder</option>
+                    <option value="talent-acquisition">Talent Acquisition</option>
+                    <option value="hr-consulting">HR Consulting</option>
+                </select>
+                <textarea placeholder="Your Message" rows="4" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/9899999999" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
